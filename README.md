@@ -13,7 +13,7 @@ A Transit Network Redesign Communication Tool
 - A chatbot that combines multicriteria routing with a large language model (LLM) to explain how individual trips may change under a proposed network relative to the existing network.
 - Consists of three stages: (1) trip information input and validation, (2) route search and ranking, and (3) LLM for comparing the routes and explainng the changes. 
 - Evaluated on Worcester Regional Transit Authority (WRTA) transit network.
-- Developed a [remix like tool[(https://github.com/vnyamollo/Network-redesign-communication) for user study to assess users perception of the tool. 
+- Developed a [remix like tool](https://github.com/vnyamollo/Network-redesign-communication) for user study to assess users perception of the tool. 
 
 **[Project Two Name](https://github.com/YOUR_USERNAME/project-two)**
 One-line summary of what this project studies or builds.
