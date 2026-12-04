@@ -9,19 +9,22 @@ I'm a Ph.D. student in Transportation Engineering at [Worcester Polytechnic Inst
 ### 🔬 Current research: NLP and LLM for Transit Network Redesign
 
 **[TRACE](https://github.com/vnyamollo/TRACE)**
-A Transit Network Redesign Communication Tool
+A Transit Network Redesign Communication Tool *(2026 - ongoing)*
 - A chatbot that combines multicriteria routing with a large language model (LLM) to explain how individual trips may change under a proposed network relative to the existing network.
 - Consists of three stages: (1) trip information input and validation, (2) route search and ranking, and (3) LLM for comparing the routes and explainng the changes. 
 - Evaluated on Worcester Regional Transit Authority (WRTA) transit network.
 - Developed a [remix like tool](https://github.com/vnyamollo/Network-redesign-communication) for user study to assess users perception of the tool. 
 
-**[Project Two Name](https://github.com/YOUR_USERNAME/project-two)**
-One-line summary of what this project studies or builds.
-- Key method or data source
-- Key method or data source
-- Current status or expected output
-
-My goal is to *one sentence on the broader aim of your research agenda.*
+**[Comment Compass:](https://github.com/YOUR_USERNAME/project-two)**
+ LLM-Based Extraction of Transit Service Requests from Public Comments ·  (*Fall 2026 – ongoing*)
+- Project page · Live dashboard: 7,196 unstructured public comments turned into 10,228 typed, place-linked requests, validated against 98 hand-coded comments
+- Classifying public comments to transit agencies into a hierarchical taxonomy
+- LLM-based information extraction: pulling the request type and the place it refers to out of free-text comments (text classification, NER)
+- Comparing fine-tuned local models with GPT-style API models, evaluated against manually annotated data
+- Distinguishing Semantic Novelty from Domain Shift in Transportation Feedback · CS 554 NLP, WPI · Fall 2026 – ongoing
+- Cross-platform learning: adding Reddit transit discussions to small agency datasets, and separating new kinds of requests from shifts between platforms
+  
+Goal: a domain-specific language model for bus transit agencies that works for comments from any city, not just one
 
 ---
 
