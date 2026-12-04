@@ -8,7 +8,7 @@ I'm a Ph.D. student in Transportation Engineering at [Worcester Polytechnic Inst
 
 ### 🔬 Current research: NLP and LLM for Transit Network Redesign
 
-**[TRACE](https://github.com/vnyamollo/TRACE)**
+**[TRACE:](https://github.com/vnyamollo/TRACE)**
 A Transit Network Redesign Communication Tool *(2026 - ongoing)*
 - A chatbot that combines multicriteria routing with a large language model (LLM) to explain how individual trips may change under a proposed network relative to the existing network.
 - Consists of three stages: (1) trip information input and validation, (2) route search and ranking, and (3) LLM for comparing the routes and explainng the changes. 
