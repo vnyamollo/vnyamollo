@@ -26,17 +26,19 @@ My goal is to *one sentence on the broader aim of your research agenda.*
 
 ### ⭐ Featured projects
 
-**[Featured Project One](https://github.com/YOUR_USERNAME/featured-project-one)**
-One-line description of what it does.
-- Main feature or result
-- Main feature or result
-- Tools used (e.g., Python, R, PyTorch)
+**[Stock trading agent](https://github.com/vnyamollo/Stock-trading-agent):**
+An LLM agent that trades stock based on evidence-based descions.
+- **LLM Fine-Tuning:** Fine-tuned Qwen2.5-1.5B-Instruct using LoRA (PEFT) on its own backtested trading decisions, with loss computed on the final decision JSON.
+- **Agent & Tool Integration:** Built a multi-turn agent using Alpaca news, Alpha Vantage RSI and live quotes, and yfinance MACD and historical prices, with Google Drive caching.
+- **Trade Execution & Validation:** Implemented robust parsing, order normalization, and safeguards for position limits (1–50 shares), whitelisted symbols, and short selling.
+- **Retrieval-Based Memory:** Developed a BM25 memory system that stores trade reflections with code-verified outcomes and retrieves relevant lessons for future decisions.
+- **Backtesting & Evaluation:** Conducted point-in-time backtests without look-ahead bias, compared base and fine-tuned models, and evaluated the agent through 594 live paper-trading decision loops using Alpaca.
 
-**[Featured Project Two](https://github.com/YOUR_USERNAME/featured-project-two)**
-One-line description of what it does.
-- Main feature or result
-- Main feature or result
-- Tools used
+**[Integrating community requests into public transit network design](https://github.com/vnyamollo/Integrating-community-requests-into-public-transit-network-design-)**: A mixed-integer linear programming approach
+- **Optimization Model:** Developed a Mixed-Integer Linear Programming (MILP) model integrating community transit requests with historical ridership demand for transit network design.
+- **Case Study:** Evaluated the framework using the 15-node Mandl benchmark network and 1,488 synthetic community requests across 25 origin–destination pairs.
+- **Key Findings:** Analyzed how varying request-satisfaction thresholds influence route configurations, historical demand coverage, and total operating time.
+
 
 <!--
 ### 📄 Publications
@@ -48,7 +50,7 @@ One-line description of what it does.
 -->
 
 ---
-
+<!--
 ### 📂 Projects
 
 | Project | What it does | Area |
@@ -57,7 +59,7 @@ One-line description of what it does.
 | [project-two](https://github.com/YOUR_USERNAME/project-two) | Short description | Area |
 | [featured-project-one](https://github.com/YOUR_USERNAME/featured-project-one) | Short description | Area |
 | [featured-project-two](https://github.com/YOUR_USERNAME/featured-project-two) | Short description | Area |
-
+-->
 ---
 
 ### 🧰 Skills
