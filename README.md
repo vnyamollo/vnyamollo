@@ -10,7 +10,7 @@ I'm a Ph.D. student in Transportation Engineering at [Worcester Polytechnic Inst
 
 **[TRACE:](https://github.com/vnyamollo/TRACE)**
 A Transit Network Redesign Communication Tool *(2026 - ongoing)*
-- A chatbot that combines multicriteria routing with a large language model (LLM) to explain how individual trips may change under a proposed network relative to the existing network.
+- A [chatbot](https://vnyamollo-trace.hf.space) that combines multicriteria routing with a large language model (LLM) to explain how individual trips may change under a proposed network relative to the existing network.
 - Consists of three stages: (1) trip information input and validation, (2) route search and ranking, and (3) LLM for comparing the routes and explainng the changes. 
 - Evaluated on Worcester Regional Transit Authority (WRTA) transit network.
 - Developed a [remix like tool](https://github.com/vnyamollo/Network-redesign-communication) for user study to assess users perception of the tool. 
