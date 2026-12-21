@@ -15,7 +15,7 @@ A Transit Network Redesign Communication Tool *(2026 - ongoing)*
 - Evaluated on Worcester Regional Transit Authority (WRTA) transit network.
 - Developed a [remix like tool](https://github.com/vnyamollo/Network-redesign-communication) for user study to assess users perception of the tool. 
 
-**[Comment Compass:](https://github.com/YOUR_USERNAME/project-two)**
+**[Comment Compass:](https://github.com/vnyamollo/Comment-Compass)**
  LLM-Based Extraction of Transit Service Requests from Public Comments ·  (*Fall 2026 – ongoing*)
 - Project page · Live dashboard: 7,196 unstructured public comments turned into 10,228 typed, place-linked requests, validated against 98 hand-coded comments
 - Classifying public comments to transit agencies into a hierarchical taxonomy
